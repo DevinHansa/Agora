@@ -1,0 +1,30 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Runtime data (regenerated on each run)
+agents/
+logs/
+vector_db/
+knowledge_cache/
+backups/
+world_state.json
+social_feed.json
+
+# Output logs
+playground_output.log
+dashboard.log
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
